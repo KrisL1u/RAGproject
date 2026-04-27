@@ -1,0 +1,28 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="SmartPAI Backend" type="MavenRunConfiguration" factoryName="Maven">
+    <MavenSettings>
+      <option name="myGeneralSettings" />
+      <option name="myRunnerSettings" />
+      <option name="myRunnerParameters">
+        <MavenRunnerParameters>
+          <option name="workingDirPath" value="$PROJECT_DIR$" />
+          <option name="pomFileName" value="$PROJECT_DIR$/pom.xml" />
+          <option name="goals">
+            <list>
+              <option value="spring-boot:run" />
+            </list>
+          </option>
+          <option name="profilesMap">
+            <map>
+              <entry key="dev" value="true" />
+            </map>
+          </option>
+          <option name="resolveToWorkspace" value="false" />
+        </MavenRunnerParameters>
+      </option>
+    </MavenSettings>
+    <option name="workingDirectory" value="$PROJECT_DIR$" />
+    <option name="passParentEnvs" value="true" />
+    <method v="2" />
+  </configuration>
+</component>

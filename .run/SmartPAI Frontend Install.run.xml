@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="SmartPAI Frontend Install" type="js.build_tools.npm" factoryName="npm">
+    <package-json value="$PROJECT_DIR$/frontend/package.json" />
+    <command value="install" />
+    <node-interpreter value="project" />
+    <package-manager value="pnpm" />
+    <method v="2" />
+  </configuration>
+</component>

@@ -1,0 +1,24 @@
+services:
+  mysql:
+    container_name: paismart-local-mysql
+    volumes: !override
+      - mysql-data:/var/lib/mysql
+
+  minio:
+    container_name: paismart-local-minio
+    command: server /data --console-address ":19001" --address ":19000"
+    volumes: !override
+      - minio-data:/data
+
+  redis:
+    container_name: paismart-local-redis
+    volumes: !override
+      - redis-data:/data
+
+  kafka:
+    container_name: paismart-local-kafka
+
+  es:
+    container_name: paismart-local-es
+    volumes: !override
+      - es-data:/usr/share/elasticsearch/data
